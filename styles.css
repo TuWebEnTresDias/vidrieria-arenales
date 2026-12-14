@@ -420,3 +420,21 @@ button, input, textarea { font: inherit; }
   .footer-inner > a:last-child { font-size: clamp(15px, .88vw, 17px); }
   .footer-bottom { font-size: clamp(12px, .7vw, 14px); }
 }
+
+/* Conserva la cuadrícula editorial, con bordes suaves y relieve en fotos y CTA. */
+.brand-symbol, .arrow-link { border-radius: 9px; }
+.button { border-radius: 10px; }
+.gallery-item img { border-radius: 14px; box-shadow: 0 11px 24px #27272224; }
+.button-cream { box-shadow: 0 6px 18px #27272235; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-content { animation: arenales-intro .22s ease-out both; }
+  .button { transition: background-color .2s, color .2s, border-color .2s, transform .2s ease-out; }
+  .button:focus-visible { transform: translateY(-2px); }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .button:hover { transform: translateY(-2px); }
+}
+@keyframes arenales-intro {
+  from { opacity: .85; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
