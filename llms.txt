@@ -1,0 +1,10 @@
+# Vidriería Arenales
+
+> Vidriería y aberturas en Recoleta, Ciudad de Buenos Aires.
+
+## Páginas públicas
+
+- [Sitio oficial](https://vidrieria-arenales.com/): Presentación del negocio e información para consultas.
+- [Servicios](https://vidrieria-arenales.com/#servicios): Vidriería y aberturas.
+- [Galería](https://vidrieria-arenales.com/#galeria): Referencias visuales.
+- [Ubicación](https://vidrieria-arenales.com/#ubicacion): Información del local y horario.
