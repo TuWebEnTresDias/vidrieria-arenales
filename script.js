@@ -32,6 +32,7 @@ if (contactForm && submitButton && formNote) {
     const name = String(formData.get("name") || "").trim();
     const area = String(formData.get("area") || "").trim();
     const request = String(formData.get("message") || "").trim();
+    if (!name || !request) { formNote.textContent = "Completá tu nombre y consulta."; return; }
     const message = [
       "Hola, quiero consultar por vidriería o aberturas.",
       "Nombre: " + name,
@@ -42,6 +43,7 @@ if (contactForm && submitButton && formNote) {
     whatsappUrl.searchParams.set("text", message);
 
     formNote.textContent = "Se abrirá WhatsApp con el mensaje listo. Confirmá allí si querés enviarlo.";
+    window.SiteConversions?.formSubmitted(contactForm, "whatsapp_handoff");
     window.location.assign(whatsappUrl.toString());
   });
 
